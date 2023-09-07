@@ -16,5 +16,5 @@
 
 ### Diagramas
 
-*[Diagrama de contexto](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Contexto)
-*[Modelo de Dominio](https://github.com/ElMaikina/utfsm-isw/wiki/Modelo-de-Dominio) 
+* [Diagrama de contexto](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Contexto)
+* [Modelo de Dominio](https://github.com/ElMaikina/utfsm-isw/wiki/Modelo-de-Dominio) 
