@@ -7,3 +7,14 @@
 * Jesús Escanilla 202073570-0
 * Miguel Soto 	201973623-K 
 * Vicente Alvear 202073558-1
+
+## Información clave del proyecto:
+* [Objetivo y criterios de éxito](https://github.com/ElMaikina/utfsm-isw/wiki/Objetivo-y-Criterios-de-%C3%89xito)
+* [Requisitos del proyecto](https://github.com/ElMaikina/utfsm-isw/wiki/Requerimientos)
+* [Actores relevantes del proyecto](https://github.com/ElMaikina/utfsm-isw/wiki/Actores-Relevantes)
+* [Principales riesgos del proyecto](https://github.com/ElMaikina/utfsm-isw/wiki/Riesgos)
+
+### Diagramas
+
+*[Diagrama de contexto](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Contexto)
+*[Modelo de Dominio](https://github.com/ElMaikina/utfsm-isw/wiki/Modelo-de-Dominio) 
