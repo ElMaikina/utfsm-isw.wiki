@@ -2,5 +2,5 @@ El objetivo global de este proyecto es proveer a la municipalidad de San Benito 
 
 **Criterios de éxito**
 * Que la plataforma que soporte el ingreso , modificación y consulta de infracciones de tránsito.
-* La plataforma debe poder generar datos útiles para la municipalidad a través del desglose de los atributos de las infracciones (Por ejemplo mapas de calor por ubicación de la infracción, desglose por edad del infractor, etc),
+* La plataforma debe poder generar información útil para la municipalidad a través del desglose de los datos/atributos de las infracciones (Por ejemplo mapas de calor por ubicación de la infracción, desglose por edad del infractor, etc),
 * La plataforma debe ser lo suficientemente rápida y fácil de usar para que los funcionarios de la municipalidad efectivamente se beneficien de las herramientas y amenidades proveídas por esta.
