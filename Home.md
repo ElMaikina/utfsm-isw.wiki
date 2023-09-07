@@ -14,7 +14,7 @@
 * [Actores relevantes del proyecto](https://github.com/ElMaikina/utfsm-isw/wiki/Actores-Relevantes)
 * [Principales riesgos del proyecto](https://github.com/ElMaikina/utfsm-isw/wiki/Riesgos)
 
-### Diagramas
+### Diagramas:
 
 * [Diagrama de contexto](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Contexto)
 * [Modelo de Dominio](https://github.com/ElMaikina/utfsm-isw/wiki/Modelo-de-Dominio) 
