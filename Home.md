@@ -30,4 +30,5 @@
 * FrontEnd _dockerizado_, se puede cargar con el tutorial en la carpeta del repositorio.
 * Adición de capturas que muestran el funcionamiento del proyecto.
 * API Postman pública.
+* Adición de medidas de mitigación de riesgos.
 * La próxima historia de usuario a desarrollar será la de Municipalidad. Ésta se relaciona con la HU realizada debido a que pide lo ingresado.
