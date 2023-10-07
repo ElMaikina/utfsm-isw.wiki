@@ -20,3 +20,14 @@
 * [Modelo de Dominio](https://github.com/ElMaikina/utfsm-isw/wiki/Modelo-de-Dominio) 
 * [Diagrama de Secuencia HU1](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-1-(Inspector-Municipal))
 * [Diagrama de Secuencia HU2](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-2-(Secretario-Municipal))
+
+#### Hito 3
+
+* Se actualizó el README.md para contener todas las instrucciones de ejecución.
+* Adición de un requisito extra funcional.
+* Creación de dos diagramas de secuencia, uno para la HU implementada y otro para la HU a implementar.
+* Reparación del Diagrama de Contexto.
+* FrontEnd _dockerizado_, se puede cargar con el tutorial en la carpeta del repositorio.
+* Adición de capturas que muestran el funcionamiento del proyecto.
+* API Postman pública.
+* La próxima historia de usuario a desarrollar será la de Municipalidad. Ésta se relaciona con la HU realizada debido a que pide lo ingresado.
