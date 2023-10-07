@@ -1,1 +1,1 @@
-![modelo-entidad-relacion](https://github.com/ElMaikina/utfsm-isw/assets/103537094/2645c2fc-22d7-465b-90e9-3791b9fade88)
+![modelo-entidad-relacion](https://github.com/ElMaikina/utfsm-isw/assets/103537094/8ce83039-c721-4cc9-9b2e-290752d34063)
