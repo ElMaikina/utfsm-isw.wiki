@@ -19,3 +19,4 @@
 * [Diagrama de contexto](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Contexto)
 * [Modelo de Dominio](https://github.com/ElMaikina/utfsm-isw/wiki/Modelo-de-Dominio) 
 * [Diagrama de Secuencia HU1](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-1-(Inspector-Municipal))
+* [Diagrama de Secuencia HU2](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-2-(Secretario-Municipal))
