@@ -39,7 +39,10 @@
 Diseño
 * Se agrego el actor relevante 'Infractor' en la lista de actores de relevantes y en el diagrama de contexto, ambos actualizados en ítem
 * En POSTMAN se han documentado los servicios pedidos de la api con sus propósitos y verbos.
-* El resto de modelos de diseño no requieren mayor modificación.
+* El resto de modelos de diseño no requieren mayor modificación.\
+
+
+
 Código
 * Aplicación completa dockerizada como es pedido
 * Se ha conectado frontend con backend, y a través de app.js se puede acceder a las 3 historias de usuario
