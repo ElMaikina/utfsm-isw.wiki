@@ -37,9 +37,9 @@
 #### Hito 4
 
 Diseño
-* Se agrego el actor relevante 'Infractor' en la lista de actores de relevantes y en el diagrama de contexto, ambos actualizados en ítem
+* Se agrego el actor relevante 'Infractor' en la lista de actores de relevantes y en el diagrama de contexto, ambos actualizados en  la wiki (feedback de la presentación)
 * En POSTMAN se han documentado los servicios pedidos de la api con sus propósitos y verbos.
-* El resto de modelos de diseño no requieren mayor modificación.\
+* El resto de modelos de diseño no requieren ser modificados
 
 
 
