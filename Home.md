@@ -44,9 +44,11 @@ Diseño
 
 
 Código
-* Aplicación completa dockerizada como es pedido
+* Aplicación completa dockerizada como es pedido, revisar README
 * Se ha conectado frontend con backend, y a través de app.js se puede acceder a las 3 historias de usuario
-* Existe una carpeta en el backend llamada settingdupes, que tiene un settings.py para docker y para local(si se necesita).
+* Existe una carpeta en el backend llamada settingdupes, que tiene un settings.py para docker y para local(si se necesita). (default es docker)
 * Desde el backend se pueden acceder a todas las views y modelos creados para implementar las HU restantes.
+* HU de  mostrar infractores funciona apropiadamente, con la consola es apreciable como llega la información directamente desde la API rest.
+* Si bien no están tan desarrolladas o "bonitas" las HU, con la apliación dockerizada completamente y todas las views de API REST creadas, el desarrollo de aquí en adelante es muy directo.
 
 
