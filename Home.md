@@ -58,4 +58,4 @@ Código
 #### Avances
 * Implementación de la HU #3 (Inspector Municipal).
 * Implementación de la HU #4 (Ingreso de Usuario).
-* _Dockerización_ de los cambios. **Disclaimer:** recordar borrar _imágenes_ y _containers_ antes de probar los cambios.
+* _Dockerización_ de los cambios. Disclaimer: recordar borrar _imágenes_ y _containers_ antes de probar los cambios.
