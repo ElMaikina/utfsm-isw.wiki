@@ -21,7 +21,7 @@
 * [Diagrama de Secuencia HU1](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-1-(Inspector-Municipal))
 * [Diagrama de Secuencia HU2](https://github.com/ElMaikina/utfsm-isw/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-2-(Secretario-Municipal))
 
-#### Hito 3
+### Hito 3
 
 * Se actualizó el README.md para contener todas las instrucciones de ejecución.
 * Adición de un requisito extra funcional.
@@ -34,7 +34,7 @@
 * La próxima historia de usuario a desarrollar será la de Municipalidad. Ésta se relaciona con la HU realizada debido a que pide lo ingresado.
 
 
-#### Hito 4
+### Hito 4
 
 Diseño
 * Se agrego el actor relevante 'Infractor' en la lista de actores de relevantes y en el diagrama de contexto, ambos actualizados en  la wiki (feedback de la presentación)
@@ -51,4 +51,6 @@ Código
 * HU de  mostrar infractores funciona apropiadamente, con la consola es apreciable como llega la información directamente desde la API rest.
 * HU de 'Agregar infracción' y de 'Filtrar infracción' aún presentan complicaciones. Si bien no están tan desarrolladas o "bonitas" las HU, con la apliación dockerizada completamente y todas las views de API REST creadas, el desarrollo de aquí en adelante es muy directo.
 
-
+### Hito 5
+* Compleción de las previas HU (#1, #2 y #3) y desarrollo de la #4.
+* Definición de quinta HU
