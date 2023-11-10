@@ -52,5 +52,10 @@ Código
 * HU de 'Agregar infracción' y de 'Filtrar infracción' aún presentan complicaciones. Si bien no están tan desarrolladas o "bonitas" las HU, con la apliación dockerizada completamente y todas las views de API REST creadas, el desarrollo de aquí en adelante es muy directo.
 
 ### Hito 5
-* Compleción de las previas HU (#1, #2 y #3) y desarrollo de la #4.
-* Definición de quinta HU
+#### Correcciones
+* Modificación del _Modelo de Dominio_ para adaptarse a los modelos de django.
+* Publicación de los casos de prueba en la Wiki.
+#### Avances
+* Implementación de la HU #3 (Inspector Municipal).
+* Implementación de la HU #4 (Ingreso de Usuario).
+* _Dockerización_ de los cambios. **Disclaimer: **recordar borrar _imágenes_ y _containers_ antes de probar los cambios.
