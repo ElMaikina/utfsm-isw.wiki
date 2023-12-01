@@ -63,6 +63,6 @@ Código
 
 ### Hito 6
 
-*Se implementó HU 5. Ahora tiene la etiqueta de "completada"
-*Se confeccionó informe de los resultados obtenidos con los casos de prueba (se añadieron 6 más)
-*Se elaboró Video resumiendo la aplicación realizada, con todas las HU funcionales
+* Se implementó HU 5. Ahora tiene la etiqueta de "completada"
+* Se confeccionó informe de los resultados obtenidos con los casos de prueba (se añadieron 6 más)
+* Se elaboró Video (https://youtu.be/6wOjvA1xdtk) resumiendo la aplicación realizada, con todas las HU funcionales
